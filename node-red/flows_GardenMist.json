@@ -1,0 +1,805 @@
+[
+    {
+        "id": "1bdbafdf2b8d6777",
+        "type": "tab",
+        "label": "Automation Rule",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "881b76aa3bf33409",
+        "type": "tab",
+        "label": "Garden Mist - Dashboard Tuan 6",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "7fc85eb15832d0a7",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "0b970fa41d0c3d78",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.emqx.io",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bb9e47e38b144d16",
+        "type": "mqtt-broker",
+        "name": "EMQX",
+        "broker": "broker.emqx.io",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true
+    },
+    {
+        "id": "c6dfeea68026aa29",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "70199f8870324bce",
+        "type": "ui-theme",
+        "name": "Garden Mist",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#167c96",
+            "bgPage": "#f3f7fa",
+            "groupBg": "#ffffff",
+            "groupOutline": "#dce6eb"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "8px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c388e3add1dc45e4",
+        "type": "ui-page",
+        "name": "Giám sát",
+        "ui": "c6dfeea68026aa29",
+        "path": "/giam-sat",
+        "icon": "monitor-dashboard",
+        "layout": "grid",
+        "theme": "70199f8870324bce",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "143797a59821405e",
+        "type": "ui-group",
+        "name": "Thông số môi trường",
+        "page": "c388e3add1dc45e4",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "81f861d84fc74881",
+        "type": "ui-group",
+        "name": "Trạng thái và cảnh báo",
+        "page": "c388e3add1dc45e4",
+        "width": "6",
+        "height": "1",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "c9e36a0a07de46d6",
+        "type": "ui-group",
+        "name": "Điều khiển từ xa",
+        "page": "",
+        "width": "6",
+        "height": "1",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "6b81b25a394357d9",
+        "type": "ui-group",
+        "name": "Điều khiển từ xa",
+        "page": "c388e3add1dc45e4",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "tab": ""
+    },
+    {
+        "id": "1e8cbb10a2e999e1",
+        "type": "mqtt in",
+        "z": "1bdbafdf2b8d6777",
+        "name": "",
+        "topic": "garden/mist/status",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "7fc85eb15832d0a7",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 170,
+        "y": 240,
+        "wires": [
+            [
+                "b68fa1a960ddda33"
+            ]
+        ]
+    },
+    {
+        "id": "b68fa1a960ddda33",
+        "type": "json",
+        "z": "1bdbafdf2b8d6777",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 250,
+        "y": 340,
+        "wires": [
+            [
+                "d5963da9084c6381"
+            ]
+        ]
+    },
+    {
+        "id": "d5963da9084c6381",
+        "type": "function",
+        "z": "1bdbafdf2b8d6777",
+        "name": "function - Automation Rule",
+        "func": "\nconst s = msg.payload;\n\n// Kiem tra du lieu status\nif (!s || typeof s !== \"object\") {\n    return [\n        null,\n        { payload: { event: \"INVALID_STATUS\", data: msg.payload } }\n    ];\n}\n\nconst mode = String(s.mode || \"\").toUpperCase();\nconst temp = Number(s.temp);\n\nconst rain =\n    s.isRaining === true ||\n    String(s.isRaining).toLowerCase() === \"true\" ||\n    s.isRaining === 1;\n\nconst relay = String(s.relayState || \"\").toUpperCase();\n\nconst isOn = relay === \"BAT\" || relay === \"ON\";\nconst isOff = relay === \"TAT\" || relay === \"OFF\";\n\nlet action = null;\nlet reason = \"\";\n\n// Chi tu dong xu ly khi mode = AUTO\nif (mode !== \"AUTO\") {\n    reason = \"SKIP_MANUAL_MODE\";\n} else if (s.sensorOk !== true || !Number.isFinite(temp)) {\n    reason = \"SENSOR_INVALID\";\n} else if (rain && !isOff) {\n    action = \"off\";\n    reason = \"RAIN_PRIORITY\";\n} else if (!rain && temp > 32 && isOff) {\n    action = \"on\";\n    reason = \"TEMP_ABOVE_32\";\n} else if (!rain && temp <= 30 && isOn) {\n    action = \"off\";\n    reason = \"TEMP_AT_OR_BELOW_30\";\n} else {\n    reason = \"NO_STATE_CHANGE_REQUIRED\";\n}\n\n// Log de hien thi trong Debug\nconst log = {\n    payload: {\n        event: action ? \"RULE_TRIGGERED\" : \"NO_COMMAND\",\n        reason: reason,\n        mode: mode,\n        temp: temp,\n        isRaining: rain,\n        relayState: relay,\n        action: action\n    }\n};\n\n// Neu khong can doi trang thai, chi ghi log\nif (!action) {\n    return [null, log];\n}\n\n// Gui command den ESP32\nconst command = {\n    topic: \"garden/mist/cmd\",\n    payload: JSON.stringify({ action: action })\n};\n\nreturn [command, log];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 480,
+        "y": 340,
+        "wires": [
+            [
+                "ed24c2011e744797",
+                "844327f55c1c5943"
+            ],
+            [
+                "0396ce88611781f2"
+            ]
+        ]
+    },
+    {
+        "id": "ed24c2011e744797",
+        "type": "mqtt out",
+        "z": "1bdbafdf2b8d6777",
+        "name": "",
+        "topic": "garden/mist/cmd",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0b970fa41d0c3d78",
+        "x": 780,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "844327f55c1c5943",
+        "type": "debug",
+        "z": "1bdbafdf2b8d6777",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "0396ce88611781f2",
+        "type": "debug",
+        "z": "1bdbafdf2b8d6777",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 760,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "c1f9ed4b4ab6033b",
+        "type": "inject",
+        "z": "1bdbafdf2b8d6777",
+        "name": "Test",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{   \"temp\": 34,   \"humidity\": 60,   \"isRaining\": false,   \"relayState\": \"TAT\",   \"mode\": \"AUTO\",   \"sensorOk\": true }",
+        "payloadType": "json",
+        "x": 210,
+        "y": 460,
+        "wires": [
+            [
+                "b68fa1a960ddda33"
+            ]
+        ]
+    },
+    {
+        "id": "d53d34cd94cf97ba",
+        "type": "mqtt in",
+        "z": "881b76aa3bf33409",
+        "name": "ESP32 status",
+        "topic": "garden/mist/status",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "bb9e47e38b144d16",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 240,
+        "wires": [
+            [
+                "4efbe5d6e222bc2a",
+                "3d78e84c9ae64cef"
+            ]
+        ]
+    },
+    {
+        "id": "4efbe5d6e222bc2a",
+        "type": "function",
+        "z": "881b76aa3bf33409",
+        "name": "Parse status to widgets + Gauge",
+        "func": "let s = msg.payload;\ntry { if (typeof s === 'string') s = JSON.parse(s); }\ncatch(e) { node.warn('Status không phải JSON hợp lệ'); return null; }\nif (!s || typeof s !== 'object') return null;\nconst has = (k) => Object.prototype.hasOwnProperty.call(s, k);\nconst numberOrNull = v => (v === null || v === undefined || v === '') ? null : (Number.isFinite(Number(v)) ? Number(v) : null);\nconst on = v => v === true || v === 1 || ['ON','BAT','BẬT'].includes(String(v).toUpperCase());\nconst off = v => v === false || v === 0 || ['OFF','TAT','TẮT'].includes(String(v).toUpperCase());\nconst rain = has('isRaining') ? (on(s.isRaining) || String(s.isRaining).toLowerCase()==='true') : null;\nconst bad = has('sensorOk') ? (off(s.sensorOk) || String(s.sensorOk).toLowerCase()==='false') : null;\nconst relay = on(s.relayState) ? 'BẬT' : off(s.relayState) ? 'TẮT' : String(s.relayState ?? 'Chưa rõ');\nconst temp = numberOrNull(s.temp), humidity = numberOrNull(s.humidity);\nconst alert = rain === true ? 'CÓ MƯA - Kiểm tra bơm đã tắt' : bad === true ? 'CẢM BIẾN LỖI' : rain === null || bad === null ? 'Chưa đủ dữ liệu để đánh giá' : 'Bình thường';\nreturn [temp, humidity, rain === null ? 'Chưa rõ' : rain ? 'CÓ MƯA' : 'Không mưa', relay, s.mode ?? 'Chưa rõ', bad === null ? 'Chưa rõ' : bad ? 'LỖI' : 'OK', 'Đã nhận bản tin MQTT', alert].map(payload => ({payload}));",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 240,
+        "wires": [
+            [
+                "68daf05cc7df739c"
+            ],
+            [
+                "293a74c242f288f7"
+            ],
+            [
+                "4d36ded97328cc3c"
+            ],
+            [
+                "fd2b17faf983dd97"
+            ],
+            [
+                "0737d309d1485f89"
+            ],
+            [
+                "84f55f5f97592e2f"
+            ],
+            [
+                "8d27c5a92e2964aa"
+            ],
+            [
+                "5a70b02c4e091495"
+            ]
+        ]
+    },
+    {
+        "id": "cdf9c6eebd92c346",
+        "type": "mqtt out",
+        "z": "881b76aa3bf33409",
+        "name": "Command to ESP32",
+        "topic": "garden/mist/cmd",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "bb9e47e38b144d16",
+        "x": 880,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "3d78e84c9ae64cef",
+        "type": "debug",
+        "z": "881b76aa3bf33409",
+        "name": "DEBUG - MQTT status ESP32",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 510,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "0895644f819e3bb7",
+        "type": "ui-button",
+        "z": "881b76aa3bf33409",
+        "group": "6b81b25a394357d9",
+        "name": "BẬT BƠM",
+        "label": "BẬT BƠM",
+        "order": 1,
+        "width": 2,
+        "height": 1,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"action\":\"on\"}",
+        "payloadType": "str",
+        "topic": "garden/mist/cmd",
+        "topicType": "str",
+        "buttonColor": "green",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 440,
+        "y": 620,
+        "wires": [
+            [
+                "cdf9c6eebd92c346"
+            ]
+        ]
+    },
+    {
+        "id": "d54847348174bd0b",
+        "type": "ui-button",
+        "z": "881b76aa3bf33409",
+        "group": "6b81b25a394357d9",
+        "name": "TẮT BƠM",
+        "label": "TẮT BƠM",
+        "order": 2,
+        "width": 2,
+        "height": 1,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"action\":\"off\"}",
+        "payloadType": "str",
+        "topic": "garden/mist/cmd",
+        "topicType": "str",
+        "buttonColor": "red",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 440,
+        "y": 685,
+        "wires": [
+            [
+                "cdf9c6eebd92c346"
+            ]
+        ]
+    },
+    {
+        "id": "303d2a888e677ca3",
+        "type": "ui-button",
+        "z": "881b76aa3bf33409",
+        "group": "6b81b25a394357d9",
+        "name": "AUTO",
+        "label": "AUTO",
+        "order": 3,
+        "width": 2,
+        "height": 1,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "{\"action\":\"auto\"}",
+        "payloadType": "str",
+        "topic": "garden/mist/cmd",
+        "topicType": "str",
+        "buttonColor": "blue",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 440,
+        "y": 750,
+        "wires": [
+            [
+                "cdf9c6eebd92c346"
+            ]
+        ]
+    },
+    {
+        "id": "4d36ded97328cc3c",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "143797a59821405e",
+        "order": 3,
+        "width": 3,
+        "height": 1,
+        "name": "Trời mưa",
+        "label": "Trời mưa",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "fd2b17faf983dd97",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "81f861d84fc74881",
+        "order": 1,
+        "width": 3,
+        "height": 1,
+        "name": "Bơm / Van",
+        "label": "Bơm / Van",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "0737d309d1485f89",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "81f861d84fc74881",
+        "order": 2,
+        "width": 3,
+        "height": 1,
+        "name": "Chế độ",
+        "label": "Chế độ",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "84f55f5f97592e2f",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "81f861d84fc74881",
+        "order": 3,
+        "width": 3,
+        "height": 1,
+        "name": "Cảm biến",
+        "label": "Cảm biến",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "8d27c5a92e2964aa",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "81f861d84fc74881",
+        "order": 4,
+        "width": 3,
+        "height": 1,
+        "name": "Kết nối",
+        "label": "Kết nối",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "5a70b02c4e091495",
+        "type": "ui-text",
+        "z": "881b76aa3bf33409",
+        "group": "81f861d84fc74881",
+        "order": 5,
+        "width": 6,
+        "height": 1,
+        "name": "Cảnh báo",
+        "label": "Cảnh báo",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#333333",
+        "wrapText": false,
+        "className": "",
+        "x": 800,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "68daf05cc7df739c",
+        "type": "ui-gauge",
+        "z": "881b76aa3bf33409",
+        "name": "Nhiệt độ",
+        "group": "143797a59821405e",
+        "order": 1,
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Nhiệt độ",
+        "alwaysShowTitle": true,
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#3b82f6"
+            },
+            {
+                "from": "30",
+                "color": "#f59e0b"
+            },
+            {
+                "from": "40",
+                "color": "#ef4444"
+            }
+        ],
+        "min": 0,
+        "max": 60,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "className": "",
+        "x": 800,
+        "y": 80,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "293a74c242f288f7",
+        "type": "ui-gauge",
+        "z": "881b76aa3bf33409",
+        "name": "Độ ẩm",
+        "group": "143797a59821405e",
+        "order": 2,
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Độ ẩm",
+        "alwaysShowTitle": true,
+        "units": "%",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#3b82f6"
+            },
+            {
+                "from": "60",
+                "color": "#f59e0b"
+            },
+            {
+                "from": "85",
+                "color": "#ef4444"
+            }
+        ],
+        "min": 0,
+        "max": 100,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "className": "",
+        "x": 800,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8f2c4bb01bf3eb3f",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.33.0"
+        }
+    }
+]
